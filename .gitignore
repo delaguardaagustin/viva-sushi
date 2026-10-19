@@ -1,2 +1,5 @@
 qa/
 node_modules/
+# documentos tributarios: nunca a un repositorio público
+*DTE*.pdf
+*.pdf
